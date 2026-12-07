@@ -1,1 +1,26 @@
+# Credenciales
 .env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Datos locales (la caché se regenera; metrics.jsonl SÍ se versiona como evidencia)
+data/cache.json
+
+# Corridas con el proveedor simulado (no son resultados reales)
+evals/results/mock__*.jsonl
+evals/results/adversarial__mock__*.jsonl
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
