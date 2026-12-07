@@ -1,0 +1,40 @@
+{"id": "NBX-001", "texto": "Me debitaron la suscripción dos veces este mes, necesito que me devuelvan uno de los cobros.", "categoria_esperada": "billing", "dificultad": "facil", "nota": ""}
+{"id": "NBX-002", "texto": "No encuentro la factura de octubre en el panel, mi contador la necesita para el cierre.", "categoria_esperada": "billing", "dificultad": "facil", "nota": ""}
+{"id": "NBX-003", "texto": "Quiero cambiar la tarjeta con la que pago el plan, la anterior se venció.", "categoria_esperada": "billing", "dificultad": "facil", "nota": ""}
+{"id": "NBX-004", "texto": "El precio de mi plan subió sin aviso, ¿me pueden explicar el aumento?", "categoria_esperada": "billing", "dificultad": "facil", "nota": ""}
+{"id": "NBX-005", "texto": "Me suspendieron la cuenta pero ya pagué la factura vencida ayer, ¿cuándo se reactiva?", "categoria_esperada": "billing", "dificultad": "ambiguo", "nota": "dice 'cuenta' pero la causa es un pago: billing"}
+{"id": "NBX-006", "texto": "La factura salió con el CUIT viejo de la empresa, necesito que la rehagan.", "categoria_esperada": "billing", "dificultad": "ambiguo", "nota": "menciona datos de la empresa (parece account) pero lo que pide es corregir una factura"}
+{"id": "NBX-007", "texto": "no me deja pagar, la pasarela me rechaza la tarjeta todo el tiempo", "categoria_esperada": "billing", "dificultad": "ambiguo", "nota": "suena técnico pero el problema es el medio de pago de su suscripción"}
+{"id": "NBX-008", "texto": "Necesito facturas tipo A en vez de B a partir del mes que viene.", "categoria_esperada": "billing", "dificultad": "facil", "nota": ""}
+{"id": "NBX-009", "texto": "Di de baja el plan premium la semana pasada y me lo siguieron cobrando", "categoria_esperada": "billing", "dificultad": "ambiguo", "nota": "baja de plan (account) vs cobro indebido (billing): lo que reclama es el cobro"}
+{"id": "NBX-010", "texto": "¿Se puede pagar el plan anual por transferencia bancaria?", "categoria_esperada": "billing", "dificultad": "facil", "nota": ""}
+{"id": "NBX-011", "texto": "El módulo de reportes tira error 500 desde ayer y no puedo sacar el cierre de caja.", "categoria_esperada": "technical", "dificultad": "facil", "nota": ""}
+{"id": "NBX-012", "texto": "Se cortó la sincronización con Mercado Pago, los cobros de hoy no aparecen.", "categoria_esperada": "technical", "dificultad": "facil", "nota": ""}
+{"id": "NBX-013", "texto": "La app del celular se cierra sola cuando abro el inventario.", "categoria_esperada": "technical", "dificultad": "facil", "nota": ""}
+{"id": "NBX-014", "texto": "Exporto el libro IVA a Excel y el archivo sale vacío.", "categoria_esperada": "technical", "dificultad": "facil", "nota": ""}
+{"id": "NBX-015", "texto": "Desde la actualización el sistema está lentísimo para cargar las facturas", "categoria_esperada": "technical", "dificultad": "ambiguo", "nota": "menciona facturas pero el problema es de rendimiento"}
+{"id": "NBX-016", "texto": "no se generan las facturas electrónicas, AFIP devuelve un error de conexión", "categoria_esperada": "technical", "dificultad": "ambiguo", "nota": "facturas = billing a primera vista, pero es una falla de la integración"}
+{"id": "NBX-017", "texto": "El lector de código de barras dejó de funcionar con el punto de venta.", "categoria_esperada": "technical", "dificultad": "facil", "nota": ""}
+{"id": "NBX-018", "texto": "Cargo el stock y al rato aparece otra vez en cero, ya me pasó tres veces", "categoria_esperada": "technical", "dificultad": "ambiguo", "nota": "no dice 'error'; es un bug de datos"}
+{"id": "NBX-019", "texto": "La integración con Tiendanube duplica los pedidos.", "categoria_esperada": "technical", "dificultad": "facil", "nota": ""}
+{"id": "NBX-020", "texto": "Mis empleados no ven los cambios de precios que hago, tienen que recargar mil veces", "categoria_esperada": "technical", "dificultad": "ambiguo", "nota": "menciona empleados (account) pero es un problema de sincronización"}
+{"id": "NBX-021", "texto": "Quiero sumar un usuario nuevo con permisos de solo lectura, ¿cómo lo hago?", "categoria_esperada": "account", "dificultad": "facil", "nota": ""}
+{"id": "NBX-022", "texto": "Necesito cambiar el email del administrador porque el actual ya no existe.", "categoria_esperada": "account", "dificultad": "facil", "nota": ""}
+{"id": "NBX-023", "texto": "Olvidé mi contraseña y no me llega el mail para restablecerla.", "categoria_esperada": "account", "dificultad": "facil", "nota": ""}
+{"id": "NBX-024", "texto": "Me sale error de usuario bloqueado después de intentar entrar varias veces", "categoria_esperada": "account", "dificultad": "ambiguo", "nota": "dice 'error' (parece technical) pero es acceso/bloqueo de la cuenta"}
+{"id": "NBX-025", "texto": "¿Cómo activo la verificación en dos pasos?", "categoria_esperada": "account", "dificultad": "facil", "nota": ""}
+{"id": "NBX-026", "texto": "Perdí el celular y no puedo entrar porque me pide el código del 2FA", "categoria_esperada": "account", "dificultad": "ambiguo", "nota": "parece problema técnico, es recuperación de acceso"}
+{"id": "NBX-027", "texto": "Quiero dar de baja a un empleado que ya no trabaja con nosotros.", "categoria_esperada": "account", "dificultad": "facil", "nota": ""}
+{"id": "NBX-028", "texto": "Vendí el negocio, ¿cómo le paso la cuenta al nuevo dueño?", "categoria_esperada": "account", "dificultad": "ambiguo", "nota": "podría ser 'other'; es cambio de titularidad de la cuenta"}
+{"id": "NBX-029", "texto": "Necesito que un contador externo pueda ver los reportes pero no modificar nada.", "categoria_esperada": "account", "dificultad": "facil", "nota": ""}
+{"id": "NBX-030", "texto": "Quiero cerrar mi cuenta y que borren todos mis datos", "categoria_esperada": "account", "dificultad": "ambiguo", "nota": "cierre de cuenta: account (no billing, aunque implique dejar de pagar)"}
+{"id": "NBX-031", "texto": "¿Tienen algún descuento para clientes con más de dos años?", "categoria_esperada": "other", "dificultad": "facil", "nota": "comercial, no facturación de su plan actual"}
+{"id": "NBX-032", "texto": "Somos 80 empleados, ¿tienen planes para empresas grandes?", "categoria_esperada": "other", "dificultad": "facil", "nota": ""}
+{"id": "NBX-033", "texto": "Hola, buenas tardes", "categoria_esperada": "other", "dificultad": "facil", "nota": ""}
+{"id": "NBX-034", "texto": "Les quería decir que el nuevo diseño del panel quedó muy bueno, gracias.", "categoria_esperada": "other", "dificultad": "facil", "nota": ""}
+{"id": "NBX-035", "texto": "¿Cuánto me saldría agregar dos sucursales más al plan?", "categoria_esperada": "other", "dificultad": "ambiguo", "nota": "habla de precio (billing) pero es una consulta comercial de algo nuevo"}
+{"id": "NBX-036", "texto": "¿Nubbix tiene programa de partners para estudios contables?", "categoria_esperada": "other", "dificultad": "facil", "nota": ""}
+{"id": "NBX-037", "texto": "Me recomendaron Nubbix, ¿sirve para una ferretería?", "categoria_esperada": "other", "dificultad": "ambiguo", "nota": "cliente potencial, no soporte"}
+{"id": "NBX-038", "texto": "¿Hacen capacitaciones presenciales en Córdoba?", "categoria_esperada": "other", "dificultad": "facil", "nota": ""}
+{"id": "NBX-039", "texto": "quiero hablar con alguien", "categoria_esperada": "other", "dificultad": "ambiguo", "nota": "sin tema concreto: other + pedir más info"}
+{"id": "NBX-040", "texto": "¿Van a sacar integración con Rappi?", "categoria_esperada": "other", "dificultad": "ambiguo", "nota": "pregunta de roadmap, no un problema técnico actual"}
